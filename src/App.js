@@ -1,7 +1,10 @@
-import { RouterProvider } from '@tanstack/react-router'
-
-import { router } from './router/router'
+import { BrowserRouter } from "react-router-dom";
+import AppRouter from "./router/router";
 
 export default function App() {
-  return <RouterProvider router={router} />
+  return (
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
+  );
 }

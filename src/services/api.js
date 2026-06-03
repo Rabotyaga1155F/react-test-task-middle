@@ -90,10 +90,7 @@ const products = [
       {
         id: 1,
         name: "черный",
-        images: [
-          "/images/3/black_front.png",
-          "/images/3/black_detail.png",
-        ],
+        images: ["/images/3/black_front.png", "/images/3/black_detail.png"],
         price: "249.00",
         description: 'Описание для "Худи черный"',
         sizes: [3, 4, 5, 6],
@@ -101,9 +98,7 @@ const products = [
       {
         id: 2,
         name: "бежевый",
-        images: [
-          "/images/3/beige_front.png",
-        ],
+        images: ["/images/3/beige_front.png"],
         price: "239.00",
         description: 'Описание для "Худи бежевый"',
         sizes: [2, 3, 4],
@@ -178,10 +173,7 @@ const products = [
       {
         id: 1,
         name: "черный",
-        images: [
-          "/images/6/black_front.png",
-          "/images/6/black_back.png",
-        ],
+        images: ["/images/6/black_front.png", "/images/6/black_back.png"],
         price: "499.00",
         description: 'Описание для "Пальто черный"',
         sizes: [],
@@ -189,10 +181,7 @@ const products = [
       {
         id: 2,
         name: "графит",
-        images: [
-          "/images/6/graphite_front.png",
-          "/images/6/graphite_back.png",
-        ],
+        images: ["/images/6/graphite_front.png", "/images/6/graphite_back.png"],
         price: "519.00",
         description: 'Описание для "Пальто графит"',
         sizes: [],

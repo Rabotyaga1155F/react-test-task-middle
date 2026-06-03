@@ -3,10 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@tanstack/react-router": "^1.120.20",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-scripts": "5.0.1"
+    "react-router-dom": "^6.30.4",
+    "react-scripts": "5.0.1",
+    "zustand": "^5.0.14"
   },
   "scripts": {
     "start": "react-scripts start",

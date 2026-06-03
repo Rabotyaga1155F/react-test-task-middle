@@ -1,21 +1,25 @@
-import {
-  createRootRoute,
-  createRoute,
-  createRouter,
-} from '@tanstack/react-router'
-import RootLayout from '../components/layouts/root/RootLayout'
-import ProductsPage from '../components/pages/products/ProductsPage'
+import { Route, Routes, useParams } from "react-router-dom";
+import RootLayout from "../components/layouts/root/RootLayout";
+import CartPage from "../components/pages/cart/CartPage";
+import ProductPage from "../components/pages/product/ProductPage";
+import ProductsPage from "../components/pages/products/ProductsPage";
 
-const rootRoute = createRootRoute({
-  component: RootLayout,
-})
+const ProductRoute = () => {
+  const { productId } = useParams();
 
-const indexRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: '/',
-  component: ProductsPage,
-})
+  return <ProductPage productId={productId} />;
+};
 
-const routeTree = rootRoute.addChildren([indexRoute])
+const AppRouter = () => {
+  return (
+    <Routes>
+      <Route path="/" element={<RootLayout />}>
+        <Route index element={<ProductsPage />} />
+        <Route path="cart" element={<CartPage />} />
+        <Route path="products/:productId" element={<ProductRoute />} />
+      </Route>
+    </Routes>
+  );
+};
 
-export const router = createRouter({ routeTree })
+export default AppRouter;
